@@ -1,0 +1,6 @@
+oracleJdk-26/
+.vscode/
+*.class
+*.jar
+*.log
+.DS_Store
